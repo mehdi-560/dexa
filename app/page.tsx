@@ -7,6 +7,7 @@ import PricingTiers from "@/components/home/PricingTiers";
 import WhyEightPercent from "@/components/home/WhyEightPercent";
 import Testimonials from "@/components/home/Testimonials";
 import FAQ from "@/components/home/FAQ";
+import StateLinks from "@/components/home/StateLinks";
 import FinalCTA from "@/components/home/FinalCTA";
 import Reveal from "@/components/ui/Reveal";
 import JsonLd from "@/components/seo/JsonLd";
@@ -38,7 +39,8 @@ export default function HomePage() {
       <Reveal><WhyEightPercent /></Reveal>
       <Reveal><Testimonials /></Reveal>
       <Reveal><FAQ /></Reveal>
-
+      
+      <StateLinks />
       <FinalCTA />
     </>
   );

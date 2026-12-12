@@ -11,7 +11,7 @@ import { PRICING_FAQS } from "@/content/pricing-faqs";
 export const metadata: Metadata = {
   title: "Truck Dispatch Pricing — Transparent 6–8% Per Load, No Contracts",
   description:
-    "Dexent dispatch pricing: 8% for owner-operators (1–5 trucks), 7% for 6–10 trucks, 6% for 10+ trucks. New MC authorities pay $100/mo + 8% for 3 months. No setup fees, no contracts.",
+    "Dexent dispatch pricing: 8% (1–5 trucks), 7% (6–10), 6% (10+). New MC: 8% with a $100 monthly minimum, not an extra fee. No setup fees, no contracts.",
   alternates: { canonical: "/pricing" },
   openGraph: {
     title: "Truck Dispatch Pricing | Dexent",
@@ -46,8 +46,8 @@ export default function PricingPage() {
           Most truck dispatchers charge 5–10% of each load. Dexent charges{" "}
           <strong className="text-ink">8% per load for owner-operators</strong>{" "}
           (1–5 trucks), 7% for 6–10 trucks, and 6% for fleets of 10+. New MC
-          authorities pay <strong className="text-ink">$100/month + 8%</strong>{" "}
-          for their first 3 months, then just 8% with no monthly fee. No setup
+          authorities pay <strong className="text-ink">8% with a $100 monthly minimum (not an extra fee)</strong>{" "}
+          for their first 3 months, then just 8% with no minimum. No setup
           fees, no contracts, no hidden costs.
         </p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
@@ -69,8 +69,8 @@ export default function PricingPage() {
                 {PRICING.newMc.name.toUpperCase()}
               </span>
               <div className="mt-1.5 text-3xl font-semibold font-[family-name:var(--font-display)]">
-                ${PRICING.newMc.monthly}
-                <span className="text-sm font-normal text-steel">/mo + {PRICING.newMc.percent}%</span>
+                {PRICING.newMc.percent}%
+                <span className="text-sm font-normal text-steel">per load · ${PRICING.newMc.monthly} monthly minimum</span>
               </div>
               <p className="mt-2 text-[13px] leading-relaxed text-steel">
                 {PRICING.newMc.window}. {PRICING.newMc.note}

@@ -99,7 +99,7 @@ export default async function StatePage({
           fleets across {st.name}, from {st.hubs.slice(0, 3).join(", ")} and
           beyond. We know {st.name}'s freight and negotiate hard on every load —
           at {PRICING.tiers[0].percent}% for 1–5 trucks, with new authorities
-          starting at ${PRICING.newMc.monthly}/mo + {PRICING.newMc.percent}% for
+          starting at {PRICING.newMc.percent}% with a ${PRICING.newMc.monthly} monthly minimum (not an extra fee) for
           3 months. No contracts.
         </p>
         <div className="mt-6 flex flex-wrap gap-3">

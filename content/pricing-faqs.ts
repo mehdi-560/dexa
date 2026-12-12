@@ -6,7 +6,7 @@
 export const PRICING_FAQS = [
   {
     q: "How much does a truck dispatcher cost?",
-    a: "Most truck dispatchers charge 5–10% of each load, or a flat weekly fee. Dexent charges 8% per load for owner-operators (1–5 trucks), 7% for 6–10 trucks, and 6% for fleets of 10+. New MC authorities pay $100/month plus 8% for their first 3 months, then just 8% with no monthly fee.",
+    a: "Most truck dispatchers charge 5–10% of each load, or a flat weekly fee. Dexent charges 8% per load for owner-operators (1–5 trucks), 7% for 6–10 trucks, and 6% for fleets of 10+. New MC authorities pay 8% with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee) for their first 3 months, then just 8% with no minimum.",
   },
   {
     q: "Is a percentage or a flat fee better for dispatch?",
@@ -25,7 +25,7 @@ export const PRICING_FAQS = [
     a: "Load sourcing and negotiation, booking, rate confirmations, broker setup and paperwork, and ongoing support. There are no hidden add-ons — the percentage is the price.",
   },
   {
-    q: "When does the $100/month new-authority fee stop?",
-    a: "Automatically after your first 3 months. New MC authorities pay $100/month plus 8% while getting established; once the 3 months are up, the monthly fee drops off and you continue at the standard 8%.",
+    q: "When does the $100 new-authority minimum stop?",
+    a: "Automatically after your first 3 months. New MC authorities pay 8% with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee) while getting established; once the 3 months are up, the minimum drops off and you continue at the standard 8%.",
   },
 ];

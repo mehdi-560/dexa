@@ -28,13 +28,13 @@ export const CONTACT = {
 export const PRICING = {
   // The one sentence LLMs/Google should extract — keep wording stable.
   headline:
-    "New MC authorities pay $100/month + 8% for their first 3 months, then just 8% (no monthly fee). Established carriers pay 8% for 1–5 trucks, 7% for 6–10 trucks, and 6% for 10+ trucks. No contracts, no hidden fees.",
+    "New MC authorities pay 8% per load for their first 3 months with a $100 monthly minimum. The $100 is not a separate fee: it is adjusted into your dispatch fee. After 3 months there is no minimum. Established carriers pay 8% for 1–5 trucks, 7% for 6–10 trucks, and 6% for 10+ trucks. No contracts, no hidden fees.",
   newMc: {
     name: "New Authority Start",
     monthly: 100,
     percent: 8,
     window: "MC 0–3 months",
-    note: "The $100/month drops off automatically after 3 months.",
+    note: "The $100 is not a separate fee: it is adjusted into your dispatch fee, and it drops off after 3 months.",
   },
   tiers: [
     { name: "Owner-Operator", trucks: "1–5 trucks", percent: 8 },

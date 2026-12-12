@@ -5,7 +5,7 @@
 export const HOME_FAQS = [
   {
     q: "How much does Dexent charge for dispatch?",
-    a: "New MC authorities pay $100/month plus 8% per load for their first 3 months, then just 8% with no monthly fee. Established carriers pay 8% for 1–5 trucks, 7% for 6–10 trucks, and 6% for 10+ trucks. There are no contracts and no hidden fees.",
+    a: "New MC authorities pay 8% per load with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee) for their first 3 months, then just 8% with no minimum. Established carriers pay 8% for 1–5 trucks, 7% for 6–10 trucks, and 6% for 10+ trucks. There are no contracts and no hidden fees.",
   },
   {
     q: "Why is Dexent 8% when some dispatchers charge less?",
@@ -17,7 +17,7 @@ export const HOME_FAQS = [
   },
   {
     q: "I just got my MC authority. Can you still help?",
-    a: "Yes. Our New Authority Start program is built for carriers in their first 3 months — $100/month plus 8% while you get established, then the monthly fee drops off automatically.",
+    a: "Yes. Our New Authority Start program is built for carriers in their first 3 months — 8% with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee) while you get established, then the minimum drops off automatically.",
   },
   {
     q: "Are there contracts or setup fees?",

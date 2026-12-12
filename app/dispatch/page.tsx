@@ -7,6 +7,7 @@ import Reveal from "@/components/ui/Reveal";
 import FinalCTA from "@/components/home/FinalCTA";
 import { serviceSchema } from "@/lib/schema";
 import { canonical } from "@/lib/seo";
+import StateLinks from "@/components/home/StateLinks";
 import { EQUIPMENT, SITE } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -75,6 +76,7 @@ export default function DispatchHubPage() {
         </section>
       </Reveal>
 
+      <StateLinks />
       <FinalCTA />
     </>
   );

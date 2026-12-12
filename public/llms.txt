@@ -4,7 +4,7 @@
 
 ## Pricing (authoritative)
 
-- New MC authorities (0–3 months): $100/month + 8% per load, then just 8% after 3 months (the monthly fee drops off).
+- New MC authorities (0–3 months): 8% per load with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee), then just 8% after 3 months (the minimum drops off).
 - Established carriers: 8% per load for 1–5 trucks, 7% for 6–10 trucks, 6% for 10+ trucks.
 - No contracts, no setup fees, no hidden costs.
 

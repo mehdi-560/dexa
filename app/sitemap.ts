@@ -1,10 +1,12 @@
 // dexent/app/sitemap.ts
 // Auto-generated sitemap. Pulls from the same data as the pages, so it stays
-// in sync as you add states or blog posts — every canonical URL, no manual edits.
+// in sync as you add states or blog posts. State guides use their real
+// "last reviewed" date, and only indexable guides are listed.
 
 import type { MetadataRoute } from "next";
 import { SITE, EQUIPMENT } from "@/lib/constants";
 import { LIVE_STATE_SLUGS } from "@/content/states";
+import { STATE_GUIDES, INDEXABLE_GUIDE_SLUGS } from "@/content/state-guides";
 import { getAllPostSlugs } from "@/lib/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -18,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/pricing", priority: 0.9, freq: "monthly" },
     { path: "/new-mc-program", priority: 0.8, freq: "monthly" },
     { path: "/roll-with-dexent", priority: 0.7, freq: "monthly" },
+    { path: "/partners", priority: 0.7, freq: "monthly" },
     { path: "/reviews", priority: 0.6, freq: "monthly" },
     { path: "/about", priority: 0.5, freq: "yearly" },
     { path: "/contact", priority: 0.7, freq: "yearly" },
@@ -33,6 +36,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: p.priority,
   }));
 
+  // State guides (Wave 1): real review dates, indexable guides only
+  for (const slug of INDEXABLE_GUIDE_SLUGS) {
+    entries.push({
+      url: `${base}/states/${slug}`,
+      lastModified: new Date(STATE_GUIDES[slug].reviewedDateISO),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    });
+  }
+
   // Equipment hubs
   for (const e of EQUIPMENT) {
     entries.push({
@@ -41,7 +54,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.8,
     });
-    // Equipment × live state pages
+    // Equipment × live state pages (to be trimmed in a later wave)
     for (const s of LIVE_STATE_SLUGS) {
       entries.push({
         url: `${base}/dispatch/${e.slug}/${s}`,

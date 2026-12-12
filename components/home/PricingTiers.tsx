@@ -21,9 +21,9 @@ export default function PricingTiers() {
             {PRICING.newMc.name.toUpperCase()}
           </span>
           <div className="mt-1.5 text-2xl font-semibold font-[family-name:var(--font-display)]">
-            ${PRICING.newMc.monthly}
+            {PRICING.newMc.percent}%
             <span className="text-[13px] font-normal text-steel">
-              /mo + {PRICING.newMc.percent}%
+              per load · ${PRICING.newMc.monthly} monthly minimum
             </span>
           </div>
           <p className="mt-2 text-[12px] leading-relaxed text-steel">

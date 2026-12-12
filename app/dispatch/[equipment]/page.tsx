@@ -130,7 +130,7 @@ export default async function EquipmentHubPage({
               <h2 className="text-[16px] font-semibold text-ink">What {d.name.toLowerCase()} pays</h2>
               <p className="mt-2 text-[14px] leading-relaxed text-steel">{d.rateContext}</p>
               <p className="mt-3 text-[13px] text-steel">
-                Pricing: {PRICING.tiers[0].percent}% for 1–5 trucks. New MC? ${PRICING.newMc.monthly}/mo + {PRICING.newMc.percent}% for 3 months.
+                Pricing: {PRICING.tiers[0].percent}% for 1–5 trucks. New MC? {PRICING.newMc.percent}% with a ${PRICING.newMc.monthly} monthly minimum (not an extra fee) for 3 months.
               </p>
             </div>
           </div>

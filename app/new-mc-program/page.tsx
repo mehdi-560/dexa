@@ -9,14 +9,14 @@ import { PRICING, SITE, CONTACT } from "@/lib/constants";
 import { NEW_MC_FAQS } from "@/content/new-mc-faqs";
 
 export const metadata: Metadata = {
-  title: "Dispatch for New MC Authorities — $100/mo + 8% for Your First 3 Months",
+  title: "New MC Dispatch: 8% With a $100 Monthly Minimum",
   description:
-    "New to trucking? Dexent's New Authority Start program dispatches brand-new MC authorities: $100/month + 8% per load for your first 3 months, then just 8% — the monthly fee drops off. No contracts.",
+    "Dispatch for brand-new MC authorities: 8% per load with a $100 monthly minimum (adjusted into your fee, not extra) for 3 months, then just 8%. No contracts.",
   alternates: { canonical: "/new-mc-program" },
   openGraph: {
     title: "New MC Authority Dispatch | Dexent",
     description:
-      "Dispatch built for new owner-operators. $100/mo + 8% for 3 months, then the fee drops off.",
+      "Dispatch built for new owner-operators. 8% with a $100 monthly minimum for 3 months (not an extra fee), then no minimum.",
     url: `${SITE.domain}/new-mc-program`,
   },
 };
@@ -29,13 +29,13 @@ const STEPS = [
   },
   {
     n: "2",
-    title: "Start booking at $100/mo + 8%",
-    body: "For your first 3 months you pay a flat $100/month plus 8% per load while you find your feet and build volume.",
+    title: "Start booking at 8% with a $100 minimum",
+    body: "For your first 3 months you pay 8% per load with a $100 monthly minimum. The $100 is not a separate fee: it is adjusted into your dispatch fee, so you never pay both. That is how it works while you find your feet and build volume.",
   },
   {
     n: "3",
     title: "Graduate — the fee drops off",
-    body: "After 3 months the $100/month disappears automatically. You continue at the standard 8% with no monthly fee.",
+    body: "After 3 months the $100 minimum disappears automatically. You continue at the standard 8% with no minimum.",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function NewMcProgramPage() {
         data={serviceSchema({
           name: "New MC Authority Dispatch — New Authority Start",
           description:
-            "Dispatch program for MC authorities aged 0–3 months: $100/month + 8% per load, then 8% with no monthly fee.",
+            "Dispatch program for MC authorities aged 0–3 months: 8% per load with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee), then 8% with no minimum.",
           url: `${SITE.domain}/new-mc-program`,
         })}
       />
@@ -66,9 +66,9 @@ export default function NewMcProgramPage() {
             <p className="mt-5 max-w-xl text-[16px] leading-relaxed text-steel">
               Many dispatchers won't touch a brand-new MC. Dexent will. For your
               first 3 months you pay{" "}
-              <strong className="text-ink">$100/month + 8% per load</strong> while
+              <strong className="text-ink">8% per load with a $100 monthly minimum (adjusted into your fee, not extra)</strong> while
               you get established — then the{" "}
-              <strong className="text-ink">$100 drops off automatically</strong>{" "}
+              <strong className="text-ink">$100 minimum drops off automatically</strong>{" "}
               and you continue at just 8%. No contracts, no setup fees.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
@@ -104,7 +104,7 @@ export default function NewMcProgramPage() {
             </div>
             <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-ink">
               At month 3, your price goes{" "}
-              <strong>down</strong>, not up. The $100/month simply disappears —
+              <strong>down</strong>, not up. The $100 minimum simply disappears —
               your reward for getting established with us.
             </p>
           </div>

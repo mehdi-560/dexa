@@ -20,7 +20,7 @@ export const EQUIPMENT_DETAIL: Record<string, EquipmentDetail> = {
     name: "Power Only",
     h1: "Power Only Dispatch Service for Owner-Operators",
     intro:
-      "Power only dispatch matches your tractor to pre-loaded trailers and drop-and-hook freight, so you keep moving without owning or maintaining a box. Dexent books power only loads for owner-operators nationwide at 8% (1–5 trucks), with new MC authorities starting at $100/month + 8% for their first 3 months.",
+      "Power only dispatch matches your tractor to pre-loaded trailers and drop-and-hook freight, so you keep moving without owning or maintaining a box. Dexent books power only loads for owner-operators nationwide at 8% (1–5 trucks), with new MC authorities starting at 8% with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee) for their first 3 months.",
     whatWeHaul: [
       "Drop-and-hook trailer moves for shippers and brokers",
       "Trailer repositioning and spotting",
@@ -48,7 +48,7 @@ export const EQUIPMENT_DETAIL: Record<string, EquipmentDetail> = {
     name: "Dry Van",
     h1: "Dry Van Dispatch Service for Owner-Operators & Fleets",
     intro:
-      "Dry van is the backbone of freight, and steady dry van lanes keep your truck earning consistently. Dexent dispatches dry van owner-operators and small fleets nationwide at 8% (1–5 trucks), 7% (6–10), and 6% (10+) — with new authorities starting at $100/month + 8% for 3 months.",
+      "Dry van is the backbone of freight, and steady dry van lanes keep your truck earning consistently. Dexent dispatches dry van owner-operators and small fleets nationwide at 8% (1–5 trucks), 7% (6–10), and 6% (10+) — with new authorities starting at 8% with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee) for 3 months.",
     whatWeHaul: [
       "General palletized freight",
       "Consumer goods and retail distribution",
@@ -72,7 +72,7 @@ export const EQUIPMENT_DETAIL: Record<string, EquipmentDetail> = {
     name: "Reefer",
     h1: "Reefer Dispatch Service — Temperature-Controlled Freight",
     intro:
-      "Reefer freight pays a premium, but it demands tight scheduling and reliable temp compliance. Dexent dispatches refrigerated owner-operators and fleets nationwide at 8% (1–5 trucks), and we treat reefer's higher rates as the reason to negotiate even harder. New authorities start at $100/month + 8% for 3 months.",
+      "Reefer freight pays a premium, but it demands tight scheduling and reliable temp compliance. Dexent dispatches refrigerated owner-operators and fleets nationwide at 8% (1–5 trucks), and we treat reefer's higher rates as the reason to negotiate even harder. New authorities start at 8% with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee) for 3 months.",
     whatWeHaul: [
       "Produce and fresh fruit/vegetables",
       "Frozen foods and ice cream",
@@ -96,7 +96,7 @@ export const EQUIPMENT_DETAIL: Record<string, EquipmentDetail> = {
     name: "Flatbed",
     h1: "Flatbed Dispatch Service for Owner-Operators & Fleets",
     intro:
-      "Flatbed hauls the freight that builds the country — steel, lumber, machinery — and it rewards carriers who handle securement right. Dexent dispatches flatbed owner-operators and fleets nationwide at 8% (1–5 trucks), with new authorities starting at $100/month + 8% for 3 months.",
+      "Flatbed hauls the freight that builds the country — steel, lumber, machinery — and it rewards carriers who handle securement right. Dexent dispatches flatbed owner-operators and fleets nationwide at 8% (1–5 trucks), with new authorities starting at 8% with a $100 monthly minimum (adjusted into your dispatch fee, not an extra fee) for 3 months.",
     whatWeHaul: [
       "Steel, coils, and metal products",
       "Lumber and building materials",
