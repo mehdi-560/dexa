@@ -7,6 +7,8 @@
 // NOTE: pricing text below repeats the numbers in lib/constants.ts. If pricing
 // ever changes, update both places.
 
+import { texas } from "./state-guides-texas";
+
 export type Fact = { text: string; source: string };
 export type Block = { title: string; body: string };
 export type Faq = { q: string; a: string };
@@ -15,7 +17,8 @@ export type Source = { label: string; url?: string };
 export type StateGuide = {
   slug: string;
   name: string;
-  indexable: boolean;
+  editorial: "ready" | "needs-review"; // "needs-review" pages are withheld from production
+  indexable: boolean; // search decision for a ready page
   title: string; // <title>, max ~60 chars
   metaDescription: string; // max ~160 chars
   h1: string;
@@ -41,9 +44,11 @@ export type StateGuide = {
 };
 
 export const STATE_GUIDES: Record<string, StateGuide> = {
+  texas,
   california: {
     slug: "california",
     name: "California",
+    editorial: "ready",
     indexable: true,
     title: "Truck Dispatch Services in California | Dexent",
     metaDescription:
@@ -216,6 +221,11 @@ export const STATE_GUIDES: Record<string, StateGuide> = {
 };
 
 export const GUIDE_SLUGS = Object.keys(STATE_GUIDES);
+// Ready pages that should be in search (sitemap, links, index)
 export const INDEXABLE_GUIDE_SLUGS = GUIDE_SLUGS.filter(
-  (s) => STATE_GUIDES[s].indexable,
+  (s) => STATE_GUIDES[s].editorial === "ready" && STATE_GUIDES[s].indexable,
+);
+// Pages built in production: ready ones only. Drafts build on localhost for review.
+export const BUILD_SLUGS = GUIDE_SLUGS.filter(
+  (s) => STATE_GUIDES[s].editorial === "ready" || process.env.NODE_ENV !== "production",
 );

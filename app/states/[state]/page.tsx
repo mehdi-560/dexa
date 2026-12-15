@@ -12,12 +12,12 @@ import FinalCTA from "@/components/home/FinalCTA";
 import { faqSchema } from "@/lib/schema";
 import { canonical } from "@/lib/seo";
 import { SITE, CONTACT } from "@/lib/constants";
-import { STATE_GUIDES, GUIDE_SLUGS } from "@/content/state-guides";
+import { STATE_GUIDES, BUILD_SLUGS } from "@/content/state-guides";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return GUIDE_SLUGS.map((state) => ({ state }));
+  return BUILD_SLUGS.map((state) => ({ state }));
 }
 
 type Props = { params: Promise<{ state: string }> };
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: { absolute: g.title },
     description: g.metaDescription,
     alternates: { canonical: url },
-    robots: { index: g.indexable, follow: true },
+    robots: { index: g.indexable && g.editorial === "ready", follow: true },
     openGraph: { title: g.title, description: g.metaDescription, url },
   };
 }
@@ -103,6 +103,13 @@ export default async function StateGuidePage({ params }: Props) {
         }}
       />
       <JsonLd data={faqSchema(g.faqs)} />
+
+      {g.editorial !== "ready" && (
+        <div className="bg-accent-50 px-5 py-2 text-center text-[13px] font-semibold text-accent-600">
+          DRAFT: needs review. This page is not published.
+        </div>
+      )}
+
 
       {/* Breadcrumbs */}
       <nav className="mx-auto max-w-4xl px-5 pt-8 text-[12px] text-steel" aria-label="Breadcrumb">
