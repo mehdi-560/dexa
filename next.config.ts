@@ -21,6 +21,7 @@ const nextConfig: NextConfig = {
       { source: "/services/owner-operator-dispatch", destination: "/dispatch", permanent: true },
       { source: "/services/fleet-management", destination: "/dispatch", permanent: true },
       { source: "/services/:slug*", destination: "/dispatch", permanent: true },
+      { source: "/reveiws", destination: "/reviews", permanent: true },
 
       // ---- Old conversion / misc pages ----
       { source: "/get-started", destination: "/contact", permanent: true },

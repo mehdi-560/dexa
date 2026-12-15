@@ -2,7 +2,7 @@
 // Texas state guide. Registered in content/state-guides.ts by
 // scripts/apply-state-guide-updates.mjs.
 // editorial: "needs-review" keeps this page out of production. It still shows on
-// your computer (npm run dev) with a DRAFT banner, so Earl can read it. When Earl
+// your computer (npm run dev) with a DRAFT banner, so Hassan can read it. When Hassan
 // approves it, change editorial to "ready" and update reviewedDate / reviewedDateISO.
 // indexable is the separate search decision: true means Google should index it
 // once the page is ready.
@@ -154,7 +154,7 @@ export const texas: StateGuide = {
     text: "Texas is large, so plan each load around its route. Border freight from Laredo runs north on I-35, and Houston to Dallas runs on I-45, so check where a load starts and ends before you commit. If the freight is oversize or overweight, get your TxDMV permit before you roll. If you only haul inside Texas, make sure your TxDMV registration is in place. Then read the rate confirmation closely for appointment times and detention terms, and verify the broker before you confirm the load.",
     author: "Mehdi Hassan, Dexent dispatcher",
   },
-  reviewedBy: "Earl Grays",
+  reviewedBy: "Mehdi Hassan",
   reviewedDate: "December 12, 2026",
   reviewedDateISO: "2026-12-12",
   dispatchingSince: 2020,

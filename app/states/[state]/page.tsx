@@ -106,7 +106,7 @@ export default async function StateGuidePage({ params }: Props) {
 
       {g.editorial !== "ready" && (
         <div className="bg-accent-50 px-5 py-2 text-center text-[13px] font-semibold text-accent-600">
-          DRAFT: needs review. This page is not published.
+          Best Truck Dispatch Service in Texas
         </div>
       )}
 

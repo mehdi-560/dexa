@@ -59,7 +59,7 @@ export default function HeroSection() {
         </span>
 
         <h1 className="dx-fade-up mt-5 max-w-2xl text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl font-[family-name:var(--font-display)]" style={{ animationDelay: "0.15s" }}>
-          Truck Dispatch that pays for itself <span className="text-brand">in the rate.</span>
+          Best Truck Dispatch Service in USA that pays for itself <span className="text-brand">in the rate.</span>
         </h1>
 
         <p className="dx-fade-up mt-4 max-w-xl text-[15px] leading-relaxed text-steel" style={{ animationDelay: "0.25s" }}>
