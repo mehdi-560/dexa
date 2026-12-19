@@ -12,7 +12,7 @@ import type { StateGuide } from "./state-guides";
 export const texas: StateGuide = {
   slug: "texas",
   name: "Texas",
-  editorial: "needs-review",
+  editorial: "ready",
   indexable: true,
   title: "Truck Dispatch Services in Texas | Dexent",
   metaDescription:
