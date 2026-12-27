@@ -7,6 +7,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import MobileCallBar from "@/components/layout/MobileCallBar";
+import LeadPopup from "@/components/forms/LeadPopup";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -45,6 +46,7 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <MobileCallBar />
+        <LeadPopup/>
       </body>
     </html>
   );

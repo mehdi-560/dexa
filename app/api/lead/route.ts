@@ -54,6 +54,7 @@ export async function POST(req: NextRequest) {
     phone: String(body.phone || "").trim(),
     email: body.email ? String(body.email).trim() : undefined,
     mc: body.mc ? String(body.mc).trim() : undefined,
+    dot: body.dot ? String(body.dot).trim() : undefined,
     equipment: body.equipment ? String(body.equipment).trim() : undefined,
     trucks: body.trucks ? String(body.trucks).trim() : undefined,
     message: body.message ? String(body.message).trim() : undefined,

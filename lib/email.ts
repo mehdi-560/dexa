@@ -10,6 +10,7 @@ export type Lead = {
   phone: string;
   email?: string;
   mc?: string;
+  dot?: string;
   equipment?: string;
   trucks?: string;
   message?: string;
@@ -51,6 +52,7 @@ export async function sendLeadEmail(lead: Lead): Promise<{ ok: boolean; error?: 
         `Phone:     ${lead.phone}`,
         `Email:     ${lead.email || "—"}`,
         `MC Number: ${lead.mc || "—"}`,
+        `DOT Number: ${lead.dot || "—"}`,
         `Equipment: ${lead.equipment || "—"}`,
         `Trucks:    ${lead.trucks || "—"}`,
         `Message:   ${lead.message || "—"}`,
