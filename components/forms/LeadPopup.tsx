@@ -11,7 +11,7 @@ import { usePathname } from "next/navigation";
 import { CONTACT, EQUIPMENT } from "@/lib/constants";
 
 // --- Tuning knobs -----------------------------------------------------------
-const DELAY_MS = 20_00; // open after this long on the page (set to 0 for instant: see note below)
+const DELAY_MS = 50_00; // open after this long on the page (set to 0 for instant: see note below)
 const SCROLL_TRIGGER = 0.5; // ...or once the visitor has scrolled this far (0–1)
 const SNOOZE_DAYS = 7; // after the visitor closes it, stay quiet this long
 const CONVERTED_DAYS = 90; // after they submit, stay quiet this long

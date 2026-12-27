@@ -23,7 +23,7 @@ export type Lead = {
 export async function sendLeadEmail(lead: Lead): Promise<{ ok: boolean; error?: string }> {
   const key = process.env.RESEND_API_KEY;
   const to = process.env.LEAD_TO_EMAIL;
-  const from = process.env.LEAD_FROM_EMAIL || "leads@dexentlogistics.com";
+  const from = process.env.LEAD_FROM_EMAIL || "dexentlogistics@gmail.com";
 
   if (!key || !to) {
     return { ok: false, error: "Email not configured (missing RESEND_API_KEY or LEAD_TO_EMAIL)" };
